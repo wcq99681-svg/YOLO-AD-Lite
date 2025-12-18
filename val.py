@@ -26,7 +26,7 @@ if __name__ == '__main__':
                         name='exp',
                         )
     
-    if model.task == 'detect': # 仅目标检测任务适用 需要改别的任务可以看：https://www.bilibili.com/video/BV1dBQDY6Ec5/
+    if model.task == 'detect': 
         length = result.box.p.size
         model_names = list(result.names.values())
         preprocess_time_per_image = result.speed['preprocess']
